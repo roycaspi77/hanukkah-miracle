@@ -54,7 +54,7 @@ A co-op escape-room game in Hebrew for 7–8 kids aged 10–16 playing in one ro
 4. Go to **Project settings (⚙) → General → Your apps → Web (`</>`)**, register an app (no Hosting needed) and copy the `firebaseConfig` object.
 5. Paste it into [`docs/js/config.js`](docs/js/config.js) as `window.FIREBASE_CONFIG = { ... };`. Check that `databaseURL` is included.
 
-With no config, the game runs in **local demo mode**: every "device" has to be a tab in the same browser. That's useful for rehearsing alone.
+**Already done for this repo:** Firebase project `nes-hanukkah` (database in europe-west1, rules above) is connected in `config.js`. Add `?local=1` to any page URL to rehearse in local demo mode (every "device" a tab in the same browser), or set the config to `null`.
 
 ### 2. GitHub Pages
 Push the repo and enable Pages from `main` / `/docs`. The game is then at `https://<user>.github.io/<repo>/`:
